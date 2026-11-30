@@ -1,10 +1,16 @@
-import Footer from './components/layout/Footer.tsx'
-import Navbar from './components/layout/Navbar.tsx'
-import Container from './components/ui/Container.tsx'
+import Footer from "./components/layout/Footer";
+import Navbar from "./components/layout/Navbar";
+import About from "./components/sections/About";
+import Hero from "./components/sections/Hero";
+import Section from "./components/ui/Section";
 
-// 1️⃣ Temporary placeholders so the navbar links have somewhere to scroll to
-//    Why? We replace each one with a real section in steps 4-7
-const placeholderSections = ['home', 'about', 'skills', 'projects', 'contact']
+// 1️⃣ Sections we have not built yet
+//    Why placeholders? The navbar links keep working while we build one section per step (5 to 7)
+const upcomingSections = [
+  { id: "skills", title: "Skills" },
+  { id: "projects", title: "Projects" },
+  { id: "contact", title: "Contact" },
+] as const;
 
 const App = () => (
   <>
@@ -20,17 +26,18 @@ const App = () => (
     <Navbar />
 
     <main id="main">
-      {placeholderSections.map((id) => (
-        <section key={id} id={id} className="flex min-h-[70vh] items-center border-b border-border">
-          <Container>
-            <h2 className="text-3xl font-semibold capitalize">{id}</h2>
-          </Container>
-        </section>
+      <Hero />
+      <About />
+
+      {upcomingSections.map(({ id, title }) => (
+        <Section key={id} id={id} title={title}>
+          <p className="min-h-48 text-fg-muted">Coming in the next steps.</p>
+        </Section>
       ))}
     </main>
 
     <Footer />
   </>
-)
+);
 
-export default App
+export default App;

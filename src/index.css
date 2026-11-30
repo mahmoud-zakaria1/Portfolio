@@ -84,3 +84,10 @@ button:not(:disabled),
 [role="button"]:not([aria-disabled="true"]) {
   cursor: pointer;
 }
+
+html {
+  scroll-behavior: smooth;
+  /* 8️⃣ Leave room for the sticky header when jumping to an anchor
+     Why? Without it, the section title hides under the 4rem-tall navbar after a click */
+  scroll-padding-top: 4rem;
+}
