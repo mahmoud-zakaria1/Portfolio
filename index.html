@@ -1,10 +1,25 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="light">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>portfolio</title>
+    <title>Mahmoud Zakaria | Backend & Full-Stack Developer</title>
+
+    <!-- 1️⃣ Theme init: runs before React loads
+         Why? If React decides the theme, the page flashes white and then turns dark (FOUC flicker) -->
+    <script>
+      (function () {
+        try {
+          // 2️⃣ Priority: the user's saved choice first, then the OS setting
+          var saved = localStorage.getItem('theme');
+          var system = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+          document.documentElement.setAttribute('data-theme', saved || system);
+        } catch (e) {
+          // 3️⃣ Why try/catch? localStorage can be blocked (private mode / browser settings)
+          //    and a blocked storage must never break the page
+        }
+      })();
+    </script>
   </head>
   <body>
     <div id="root"></div>
