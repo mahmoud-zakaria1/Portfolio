@@ -1,10 +1,10 @@
 import Footer from "./components/layout/Footer";
 import Navbar from "./components/layout/Navbar";
 import About from "./components/sections/About";
+import Contact from "./components/sections/Contact";
 import Hero from "./components/sections/Hero";
 import Projects from "./components/sections/Projects";
 import Skills from "./components/sections/Skills";
-import Section from "./components/ui/Section";
 
 const App = () => (
   <>
@@ -24,11 +24,7 @@ const App = () => (
       <About />
       <Skills />
       <Projects />
-
-      {/* 2️⃣ Contact is the last placeholder; we build it in step 7 */}
-      <Section id="contact" title="Contact">
-        <p className="min-h-48 text-fg-muted">Coming in the next step.</p>
-      </Section>
+      <Contact />
     </main>
 
     <Footer />

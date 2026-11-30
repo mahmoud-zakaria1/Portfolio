@@ -8,7 +8,12 @@ export const site = {
   github: "https://github.com/mahmoud-zakaria1",
   linkedin: "https://www.linkedin.com/in/mahmoud-zakaria-2644982ab/",
 
-  // 2️⃣ CV settings
+  // 2️⃣ Formspree endpoint that receives the contact form messages
+  //    Why is it safe to keep in the source? A form endpoint is public by design (it ships to every browser anyway).
+  //    Spam protection is done with a honeypot field and Formspree's own filters
+  formEndpoint: "https://formspree.io/f/mjgdqbvz",
+
+  // 3️⃣ CV settings
   //    Why an `available` flag? A download button that points to a missing file is a dead link.
   //    The Hero renders the button only when this is true.
   //    When your CV is ready: put the PDF in /public using the exact file name below, then set available to true
@@ -18,7 +23,7 @@ export const site = {
   },
 } as const;
 
-// 3️⃣ Navigation links; each href must match a section id in the page
+// 4️⃣ Navigation links; each href must match a section id in the page
 //    Why `as const`? TypeScript treats the values as literals, so a typo in an href is easier to catch
 export const navLinks = [
   { label: "About", href: "#about" },
