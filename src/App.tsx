@@ -2,12 +2,12 @@ import Footer from "./components/layout/Footer";
 import Navbar from "./components/layout/Navbar";
 import About from "./components/sections/About";
 import Hero from "./components/sections/Hero";
+import Skills from "./components/sections/Skills";
 import Section from "./components/ui/Section";
 
 // 1️⃣ Sections we have not built yet
-//    Why placeholders? The navbar links keep working while we build one section per step (5 to 7)
+//    Why placeholders? The navbar links keep working while we build one section per step (6 and 7)
 const upcomingSections = [
-  { id: "skills", title: "Skills" },
   { id: "projects", title: "Projects" },
   { id: "contact", title: "Contact" },
 ] as const;
@@ -28,6 +28,7 @@ const App = () => (
     <main id="main">
       <Hero />
       <About />
+      <Skills />
 
       {upcomingSections.map(({ id, title }) => (
         <Section key={id} id={id} title={title}>
