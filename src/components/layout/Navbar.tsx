@@ -43,8 +43,10 @@ const Navbar = () => {
           >
             {site.initials}
           </span>
-          {/* 4️⃣ Hide the full name on very small screens to keep the bar from overflowing */}
-          <span className="hidden sm:inline">{site.name}</span>
+          {/* 4️⃣ Hide the name visually on very small screens, but keep it for screen readers
+            Why sr-only and not hidden? display:none removes the text from the accessibility tree,
+              which left the logo link with no accessible name on mobile */}
+          <span className="sr-only sm:not-sr-only">{site.name}</span>
         </a>
 
         <div className="flex items-center gap-4">
