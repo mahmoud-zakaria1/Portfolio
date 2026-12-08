@@ -29,7 +29,7 @@ const Contact = () => (
       <div>
         <p className="max-w-md leading-relaxed text-fg-muted">
           I&rsquo;m looking for my first junior backend or full-stack role,
-          preferably remote. Email is the fastest way to reach me, or you can
+          in the Gulf region or remote. Email is the fastest way to reach me, or you can
           use the form.
         </p>
 

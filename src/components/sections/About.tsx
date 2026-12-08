@@ -14,7 +14,7 @@ const About = () => (
       <p>
         I studied Psychology at Alexandria University before moving into
         software development. I&rsquo;m now looking for my first role as a
-        junior backend or full-stack developer, ideally remote.
+        junior backend or full-stack developer, in the Gulf region or remote.
       </p>
     </div>
   </Section>
