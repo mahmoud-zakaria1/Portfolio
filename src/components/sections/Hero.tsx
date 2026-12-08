@@ -32,7 +32,7 @@ const Hero = () => (
             aria-hidden="true"
             className="size-2 rounded-full bg-emerald-500"
           />
-          Open to remote junior backend and full-stack roles
+          Open to junior backend and full-stack roles in the Gulf and remote
         </p>
 
         <div className="mt-8 flex flex-wrap gap-4">
