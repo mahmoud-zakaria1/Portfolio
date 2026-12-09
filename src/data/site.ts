@@ -19,7 +19,7 @@ export const site = {
   //    When your CV is ready: put the PDF in /public using the exact file name below, then set available to true
   cv: {
     url: "/Mahmoud-Zakaria-CV.pdf",
-    available: false,
+    available: true,
   },
 } as const;
 
